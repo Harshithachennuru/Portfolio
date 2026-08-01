@@ -1,0 +1,23 @@
+p{
+    color:white;
+    letter-spacing: 1px;
+}
+h2{
+    margin-top:50px;
+}
+
+.read-more-button {
+    background-color:transparent;
+    color: white;
+    padding: 5px;
+    margin-top:10px;
+    width: 100px;
+    border: 1px solid white;
+}
+
+.read-more-button:hover {
+    background-color: #fbfbfb;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
