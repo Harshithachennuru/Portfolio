@@ -4,10 +4,10 @@ function About() {
   const [showMore, setShowMore] = useState(false);
 
   return (
-    <div className="about">
+    <div className="about" id="about">
       <h2 className="About">About Me</h2>
 
-      <p>
+      <p className = "description">
         Hi, I'm <strong>Harshitha Chennuru</strong>, a passionate B.Tech Data
         Science student with a strong interest in Full Stack Web Development,
         Java, and Data Analytics. I enjoy building responsive web applications,
@@ -16,7 +16,7 @@ function About() {
       </p>
 
       {showMore && (
-        <p>
+        <p className = "description">
 
           <br />
           Currently, I am pursuing my Bachelor's degree in Data Science at

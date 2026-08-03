@@ -9,10 +9,36 @@ import {
 } from "react-icons/fa";
 
 import "./Contact.css";
-
+import { useState } from "react"
 const Contact = () => {
+  const[Name, setName] = useState("");
+  const[Email,setEmail] = useState("");
+  const[Message,setMessage] = useState("");
+  
+  function handleSubmit(e){
+    e.preventDefault();
+    fetch("http://localhost:3000/contacts",{
+      method:"POST",
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        Name:Name,
+        Email:Email,
+        Message:Message
+      })
+    })
+    .then((res)=>res.text())
+    .then((data)=>{
+      alert(data);
+      setName("");
+      setEmail("");
+      setMessage("");
+    })
+    .catch((err)=>{
+      console.log(err)
+    })
+  }
   return (
-    <section className="contact-container">
+    <section className="contact-container" id="contact">
 
       <h2 className="contact-title">Contact Me</h2>
 
@@ -66,25 +92,13 @@ const Contact = () => {
 
         </div>
 
-        <form className="contact-form">
+        <form className="contact-form" onSubmit={handleSubmit}>
 
-          <input
-            type="text"
-            placeholder="Your Name"
-            required
-          />
+          <input type="text" placeholder="Your Name" value={Name} onChange={(e)=>setName(e.target.value)} required/>
 
-          <input
-            type="email"
-            placeholder="Your Email"
-            required
-          />
+          <input type="email" placeholder="Your Email" value={Email} onChange={(e)=>setEmail(e.target.value)} required/>
 
-          <textarea
-            placeholder="Your Message"
-            rows="6"
-            required
-          ></textarea>
+         <textarea rows="6" placeholder="Your Message" value={Message} onChange={(e)=>setMessage(e.target.value)} required></textarea>
 
           <button type="submit">
             <FaPaperPlane />

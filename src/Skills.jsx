@@ -3,7 +3,7 @@ import "./Skills.css";
 
 const Skills = () => {
   return (
-    <div className="skills-container">
+    <div className="skills-container" id="skills">
        <h2 className="heading">Skills</h2>
       <h2 className="heading2">Languages & Technologies</h2>
 

@@ -4,7 +4,7 @@ import { FaAward, FaExternalLinkAlt } from "react-icons/fa";
 
 const Certifications = () => {
   return (
-    <div className="certifications-container">
+    <div className="certifications-container" id="certifications">
 
       <h2 className="cert-heading">Certifications</h2>
 
@@ -22,10 +22,12 @@ const Certifications = () => {
             July 22, 2026
           </p>
 
-          <button>
-            <FaExternalLinkAlt />
-            View Certificate
-          </button>
+          <a href="/Servicenow Certificate.pdf" target="_blank" rel="noopener noreferrer" className ="view">
+            <button>
+              <FaExternalLinkAlt />
+              View Certificate
+            </button>
+          </a>
         </div>
 
         <div className="cert-card">
@@ -40,10 +42,12 @@ const Certifications = () => {
             July 16, 2026
           </p>
 
-          <button>
-            <FaExternalLinkAlt />
-            View Certificate
-          </button>
+          <a href="/Deloitte Certification.pdf" target="_blank" rel="noopener noreferrer" className ="view">
+            <button>
+              <FaExternalLinkAlt />
+              View Certificate
+            </button>
+          </a>
         </div>
 
         <div className="cert-card">
@@ -58,10 +62,12 @@ const Certifications = () => {
             May 3, 2026
           </p>
 
-          <button>
-            <FaExternalLinkAlt />
-            View Certificate
-          </button>
+          <a href="/CodSoft.pdf" target="_blank" rel="noopener noreferrer" className ="view">
+            <button>
+              <FaExternalLinkAlt />
+              View Certificate
+            </button>
+          </a>
         </div>
 
         <div className="cert-card">
@@ -76,10 +82,12 @@ const Certifications = () => {
             August 8, 2025
           </p>
 
+          <a href="/Internship.pdf" target="_blank" rel="noopener noreferrer" className ="view">
           <button>
             <FaExternalLinkAlt />
             View Certificate
           </button>
+          </a>
         </div>
 
         <div className="cert-card">
@@ -94,10 +102,12 @@ const Certifications = () => {
             June 15, 2025
           </p>
 
+          <a href="/Geeks for geeks.pdf" target="_blank" rel="noopener noreferrer" className ="view">
           <button>
             <FaExternalLinkAlt />
             View Certificate
           </button>
+          </a>
         </div>
 
       </div>

@@ -18,15 +18,19 @@ const Home = () => {
   return (
     <div className = "total">
         <Navbar/>
-        <div className ="fullhalf">
+        <div className ="fullhalf" id="home">
 
             <div className = 'firsthalf'>
                 <p className='hi'>Hi, I'm</p>
                 <h1 className="name">Harshitha Chennuru</h1>
                 <h3>Full Stack Developer | Data Science Student</h3>
                 <p className="description">I build responsive and user friendly web applications with a passion for clean code and great design. I love turning ideas into real world solutions.</p>
-                <button className="viewmywork"> View My Work </button>
+                <a href="#projects">
+                    <button className="viewmywork">View My Work</button>
+                </a>
+                <a href="#contact">
                 <button className="contactme"> Contact Me</button>
+                </a>
                 <div className="img">
                     <a
                       href="https://www.linkedin.com/in/harshitha-ch2006/"

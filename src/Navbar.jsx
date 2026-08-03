@@ -16,10 +16,17 @@ function Navbar() {
         <li><a href="#contact">Contact</a></li>
       </ul>
 
-      <button className="resume-btn">
-    <FiDownload />
-    Download Resume
-</button>
+
+
+    <a href="/Ch Harshitha(Resume).pdf" target="_blank" rel="noopener noreferrer" className="resume-btn">
+        View Resume
+    </a>
+
+    {/* <a href="/Ch Harshitha(Resume).pdf" download className="resume-btn">
+        <FiDownload />
+        Download Resume 
+    </a> */}
+
     </nav>
   );
 }

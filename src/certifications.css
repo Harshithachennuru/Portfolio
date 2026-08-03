@@ -89,3 +89,7 @@
 .cert-card button:hover{
     transform:scale(1.05);
 }
+
+.view{
+    text-decoration: none;
+}
