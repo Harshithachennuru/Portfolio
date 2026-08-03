@@ -14,6 +14,7 @@ import {
   FaBriefcase,
 } from "react-icons/fa";
 import About from './About'
+import Footer from './Footer'
 const Home = () => {
   return (
     <div className = "total">
@@ -119,6 +120,7 @@ const Home = () => {
         <Project/>
         <Certifications/>
         <Contact/>
+        <Footer/>
     </div>
   )
 }
